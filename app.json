@@ -1,0 +1,26 @@
+{
+  "package_id": "com.example.g2workout",
+  "edition": "202601",
+  "name": "G2 Workout",
+  "version": "0.1.0",
+  "min_app_version": "2.2.10",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "g2-microphone",
+      "desc": "Record a workout set while the glasses control is pressed."
+    },
+    {
+      "name": "network",
+      "desc": "Send glasses PCM only to the local Mac running Korean Whisper.",
+      "whitelist": [
+        "172.16.70.123"
+      ]
+    }
+  ],
+  "supported_languages": [
+    "ko",
+    "en"
+  ]
+}
