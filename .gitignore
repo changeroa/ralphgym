@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env.local
+speech/.venv/
+__pycache__/
+speech/.local-venv/
+polar/*.app/
+G2-Polar-QR.png
+
+# Local demo data, credentials and generated packages
+.env
+.env.*
+!.env.example
+evidence/
+*QR*.png
+*.ehpk
+*.log
+*.wav
+*.pcm
+.DS_Store
+polar-private/
