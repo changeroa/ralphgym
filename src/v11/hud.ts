@@ -262,8 +262,8 @@ export function paint(
       footer("탭", "기구에 도착했어요");
       break;
     case "rest": {
-      text("남은 휴식", 144, 99, 21, bright, "center");
-      text(clock(rest, true), 144, 154, 60, bright, "center");
+      text("남은 휴식", 144, 122, 21, bright, "center");
+      text(clock(rest, true), 144, 180, 56, bright, "center");
       const diff = w.bpm && w.series[0] ? w.bpm - w.series[0] : null;
       text("세트 직후 대비", 302, 99, 18);
       right(
@@ -289,7 +289,7 @@ export function paint(
       });
       c.stroke();
       if (lastPoint.length) rect(lastPoint[0] - 4, lastPoint[1] - 4, 8, 8, 4);
-      if (w.repLabel) center("직전 세트 " + w.repLabel, 211, 19, mid);
+      if (w.repLabel) center("직전 세트 " + w.repLabel, 221, 19, mid);
       footer("탭", "30초 추가");
       break;
     }
